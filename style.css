@@ -1,0 +1,254 @@
+
+/* =================================
+   1. CONFIGURAÇÕES GERAIS
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #eaf1ff, #f8faff);
+    color: #263653;
+    text-align: center;
+}
+
+/* Título */
+
+h1 {
+    color: #2455a6;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+body > p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+
+/* =================================
+   2. CAIXA DA PLANTA
+================================= */
+
+.planta {
+    position: relative;
+    width: 952px;
+    max-width: 100%;
+    margin: 25px auto;
+
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(30, 64, 120, 0.15);
+    background: white;
+}
+
+/* Imagem */
+
+.planta img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/* =================================
+   3. BOTÕES DOS CÔMODOS
+================================= */
+
+.comodo {
+    position: absolute;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid #2563eb;
+    background-color: rgba(37, 99, 235, 0.10);
+
+    color: #163b78;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+/* Texto dos botões */
+
+.comodo {
+    text-shadow: 0 1px 2px white;
+}
+
+/* Efeito ao passar o mouse */
+
+.comodo:hover {
+    background-color: rgba(37, 99, 235, 0.35);
+    border-color: #123b91;
+    cursor: pointer;
+    box-shadow: inset 0 0 15px rgba(255,255,255,0.5);
+}
+
+
+/* =================================
+   4. POSIÇÃO DOS CÔMODOS
+================================= */
+
+/* RECEPÇÃO */
+
+.recepcao {
+    left: 0%;
+    top: 0%;
+    width: 63.0252%;
+    height: 29.5421%;
+}
+
+/* SALA DE REUNIÕES */
+
+.reunioes {
+    left: 0%;
+    top: 29.5421%;
+    width: 63.0252%;
+    height: 41.6544%;
+}
+
+/* ESCRITÓRIO - TODA A ÁREA VERDE */
+
+.escritorio {
+    left: 63.0252%;
+    top: 0%;
+    width: 36.9748%;
+    height: 100%;
+}
+
+/* BANHEIRO */
+
+.banheiro {
+    left: 0%;
+    top: 71.1965%;
+    width: 21.0084%;
+    height: 28.8035%;
+}
+
+/* COPA */
+
+.copa {
+    left: 21.0084%;
+    top: 71.1965%;
+    width: 42.0168%;
+    height: 28.8035%;
+}
+
+
+/* =================================
+   5. INFORMAÇÕES DOS CÔMODOS
+================================= */
+
+.info {
+    display: none;
+
+    background: white;
+    width: 90%;
+    max-width: 550px;
+
+    margin: 25px auto;
+    padding: 25px;
+
+    border-radius: 15px;
+    border: 1px solid #dbe5f5;
+
+    box-shadow: 0 6px 20px rgba(30, 64, 120, 0.10);
+
+    text-align: left;
+}
+
+/* Mostra somente o cômodo clicado */
+
+.info:target {
+    display: block;
+}
+
+/* Título das informações */
+
+.info h2 {
+    color: #2455a6;
+    font-size: 24px;
+    border-bottom: 2px solid #dce8ff;
+    padding-bottom: 10px;
+}
+
+/* Textos */
+
+.info p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* Lista de objetos */
+
+.info li {
+    color: #344563;
+    padding: 5px;
+}
+
+
+/* =================================
+   6. CUSTOMIZAÇÃO
+================================= */
+
+/* Seleção dos cômodos */
+
+.comodo:focus {
+    outline: 2px solid #123b91;
+}
+
+/* Animação das informações */
+
+.info:target {
+    animation: aparecer 0.4s ease;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =================================
+   7. RESPONSIVIDADE
+================================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 8px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .comodo {
+        border-width: 1px;
+        font-size: 10px;
+    }
+
+    .info {
+        width: 96%;
+        padding: 18px;
+    }
+}
+
+
+
